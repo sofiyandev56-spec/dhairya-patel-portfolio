@@ -179,7 +179,7 @@ export function About() {
               <div className="relative w-full h-full rounded-3xl overflow-hidden border border-line bg-surface shadow-2xl group">
                 <Image
                   src="/images/profile-about.jpg"
-                  alt="Dhairya Patel at Dandi Kutir, Gandhinagar"
+                  alt="Dhairya Patel"
                   fill
                   priority
                   className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
